@@ -1,2 +1,4 @@
-# ROS-based-Framework-for-Muscle-Machine-Interface-Control-of-Robotic-and-Prosthetic-Devices
+# ROS-based Framework for Muscle-Machine Interface Control of Robotic and Prosthetic Devices
 The University of Waikato's official repository for the student based Honours Research and Development Project 2025 (ENGEN582-25X)
+
+Prosthetic and assistive devices often struggle to provide intuitive, natural control, limiting usability and long-term adoption. EMG offers a non-invasive and reliable means of capturing muscular activity, but translating these signals into effective control requires low-latency, high-accuracy interpretation. This project seeks to address this challenge by integrating advanced machine learning and deep learning models, such as Random Forest, Support Vector Machine, Convolutional Neural Networks, and Long Short-Term Memory, within the ROS2 framework. The aim is to enable adaptive, human-centered systems that deliver fluid, lifelike robotic motion and enhance the overall user experience.
